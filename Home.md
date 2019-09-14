@@ -1,14 +1,12 @@
-#OpenTibiaCore home
+## Project vision
 
-##Project vision
+## Features
 
-##Features
+## Milestones
 
-##Milestones
+## Current project folder structure
 
-##Current project folder structure
+## About the author
 
-##About the author
-
-##Support the project
+## Support the project
 
