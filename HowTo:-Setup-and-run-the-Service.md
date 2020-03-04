@@ -2,12 +2,13 @@
 
 1) Open your command prompt window with **Git** support installed.
 
-1) Use **Git** to clone this repo:
+1) Use **Git** to clone this repository:
     
     `git clone https://github.com/jlnunez89/opentibiacore.git`
 
 1) The resulting folder will contain this structure (or similar):
-   [[https://github.com/jlnunez89/fibula-mmo/edit/master/docs/readme/folderstructure.PNG]]
+
+   [[https://github.com/jlnunez89/fibula-mmo/blob/master/docs/readme/folderstructure.PNG|alt="Image of folder structure"]]
 
 ## 2) Build the solution
 
@@ -21,7 +22,7 @@
 
 1) After you build it, the project you want to focus on is `OpenTibia.Server.Standalone`. Go into the bin folder created, and it should look something like this:
 
-    ![Image of Bin folder structure](readme/standaloneBinFolder.PNG?raw=true)
+   [[https://github.com/jlnunez89/fibula-mmo/blob/master/docs/readme/standaloneBinFolder.PNG|alt="Image of Bin folder structure"]]
 
 ## 3) Extract the Map sector files.
 
@@ -31,7 +32,7 @@
 
 1) Decompress the archive into the `OpenTibia.Server.Standalone` folder:
    
-   ![Image of Bin folder structure with Map folder](readme/standaloneBinFolderWithMap.PNG?raw=true)
+   [[https://github.com/jlnunez89/fibula-mmo/blob/master/docs/readme/standaloneBinFolderWithMap.PNG|alt="Image of Bin folder structure with Map folder"]]
 
 ## 4) Run the binary: 
 
@@ -41,15 +42,15 @@ Running the server is simple:
 
     `dotnet .\OpenTibia.Server.Standalone.dll`
 
-   ![Image of running service](readme/standaloneExecution.PNG?raw=true)
+   [[https://github.com/jlnunez89/fibula-mmo/blob/master/docs/readme/standaloneExecution.PNG|alt="Image of running service"]]
 
-> This server is designed to only load the sector files surronding players as they approach them, making it start _**really fast**_ and requiring just a few memory: usually hovering around **~60 MB** so far. This will change of course as we add up a non-in memory database, monsters, their behaviour and NPCs.
+> This server is designed to only load the sector files surrounding players as they approach them, making it start _**really fast**_ and requiring just a few memory: usually hovering around **~60 MB** so far. This will change of course as we add up a non-in memory database, monsters, their behavior and NPCs.
 
 ## 5) Log in:
 
-1) Use you favorite `7.72` client to connnect to `localhost` / `127.0.0.1` (per vanilla configuration). In my case, I use Tibia Loader:
+1) Use you favorite `7.72` client to connect to `localhost` / `127.0.0.1` (per vanilla configuration). In my case, I use Tibia Loader:
 
-    ![Image of Tibia Loader](https://github.com/jlnunez89/fibula-mmo/edit/master/docs/readme/tibiaLoader.PNG?raw=true)
+   [[https://github.com/jlnunez89/fibula-mmo/blob/master/docs/readme/ipchanger.PNG|alt="Image of IP Changer"]]
 
 1) Use the credentials for the In-Memory database:
 
